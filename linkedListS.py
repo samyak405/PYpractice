@@ -22,6 +22,34 @@ class SLL:
             print(temp.data,end="->")
             temp = temp.next
         print("None")
+    def search(self,key):
+        temp = self.head
+
+        while temp:
+            if temp.data == key:
+                print("Element Found")
+                return 
+            temp = temp.next
+
+        print("Element Notfound")
+
+    def delete(self,key):
+        if self.head is None:
+            print("List empty")
+
+        if self.head == key:
+            self.head = self.head.next
+            return
+
+        temp = self.head 
+
+        while temp :
+            if temp.next.data == key:
+                temp.next = temp.next.next
+                print("deleted")
+                return
+            temp = temp.next
+            
 
 s = SLL()
 

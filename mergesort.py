@@ -1,6 +1,7 @@
-def mergesort(arr):
+def  mergesort(arr):
     if len(arr)<=1:
         return arr
+
     mid = len(arr)//2
 
     left = mergesort(arr[:mid])
@@ -10,7 +11,8 @@ def mergesort(arr):
 
 def merge(left,right):
     result = []
-    i = j = 0
+    i=j=0
+
     while i<len(left) and j<len(right):
         if left[i]<right[j]:
             result.append(left[i])
@@ -23,5 +25,5 @@ def merge(left,right):
 
     return result
 
-arr = [38,27,43,3,9,82,10]
+arr = [10,2,22,64,4,4,979,46,64]
 print(mergesort(arr))
